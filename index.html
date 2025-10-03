@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Travel Explorer</title>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h2>Travel<span>Explorer</span></h2>
+          <p>explore the world</p>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#explore">LET'S EXPLORE</a></li>
+          <li><a href="#about">ABOUT US</a></li>
+          <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Travel Explorers</h1>
+          <h2 class="hero-subtitle">World</h2>
+          <p class="hero-tagline">A JOURNEY THROUGH TIME AND CULTURE</p>
+        </div>
+        <div class="hero-form">
+          <h3>Discover destinations, view photos, and check weather</h3>
+          <a href="#explore" class="btn-submit">Start Exploring</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Let's Explore Section -->
+    <section id="explore" class="explore-section">
+      <div class="section-header">
+        <p class="section-subtitle">TRAVEL EXPLORERS IS HOME, WHERE YOUR JOURNEY BEGINS</p>
+        <h2 class="section-title">WHERE DO YOU WANT TO GO? 
+        </h2>
+      </div>
+      <p class="explore-description">
+        Enter a destination name to explore photos and check the weather.
+      </p>
+      
+      <form id="searchForm" class="search-form">
+          <div class="search-input-wrapper">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Enter destination (e.g., Paris, Tokyo, Bali)"
+              required
+              autocomplete="off"
+            >
+            <button type="submit" class="btn-search">
+              <span>Search</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="popular-destinations">
+          <p>Popular destinations:</p>
+          <div class="popular-buttons">
+            <button class="popular-destination" data-destination="Paris">Paris</button>
+            <button class="popular-destination" data-destination="Tokyo">Tokyo</button>
+            <button class="popular-destination" data-destination="Bali">Bali</button>
+            <button class="popular-destination" data-destination="New York">New York</button>
+            <button class="popular-destination" data-destination="London">London</button>
+            <button class="popular-destination" data-destination="Dubai">Dubai</button>
+          </div>
+        </div>
+
+        <div id="searchResults" class="search-results"></div>
+      </div>
+
+
+    </section>
+
+
+    <!-- About Section -->
+    <!-- Help Section -->
+    <section id="about" class="help-section">
+      <div class="section-header">
+        <p class="section-subtitle">OUR SIMPLE MOTTO: "HOLIDAYS SHOULDN'T BE HARD"</p>
+        <h2 class="section-title">ABOUT US</h2>
+      </div>
+      <p class="help-description">
+        "Planning a trip can be overwhelming without easy access to destination info. This project offers a clean interface to explore destinations, view photos, and check weather.<br> It simplifies trip planning for users.
+        We understand that improvement is continual and that it must go on irrespective to situational demands.
+      </p>
+      <div class="help-grid">
+        <div class="help-card">
+          <div class="help-icon">📸</div>
+          <h3>BEAUTIFUL DESTINATIONS</h3>
+          <p>High-quality destination images from Unsplash</p>
+          <ul>
+            <li>You Need A Family Vacations.</li>
+            <li>Luxury Trip.</li>
+            <li>Party On Your Mind.</li>
+            <li>Offbeat and Adventure Expedition.</li>
+            <li>Or A Mixture Of Everything</li>
+          </ul>
+        </div>
+        <div class="help-card">
+          <div class="help-icon">🌤️</div>
+          <h3>REAL-TIME WEATHER</h3>
+          <p>Current weather conditions from OpenWeatherMap.</p>
+          <ul>
+            <li>Is it the correct time to visit your desired destination.</li>
+            <li>How are the climatic conditions.</li>
+            <li>Other factors about the destination and locality during your stay.</li>
+          </ul>
+        </div>
+        <div class="help-card">
+          <div class="help-icon">🎒</div>
+          <h3>HOW TO EXPLORE</h3>
+          <p>Your holiday destination totally depends on the mood of your vacation. Wherever you go, you should explore and learn more about the destination. A holiday trip is a lifetime memory, by adding certain uncommon places other than the main points of interest of the local area, can help you make the most of your trip.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h4>Know Travel Explorers</h4>
+          <ul>
+            <li><a href="#">Discover destinations with beautiful photos and real-time weather information.</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">Home</a></li>
+            <li><a href="#contact">Explore</a></li>
+            <li><a href="#contact">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Policies & FAQ's</h4>
+          <ul>
+            <li><a href="#">Tour Guidelines</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">T&C's</a></li>
+          </ul>
+        </div>
+
+        <div id="contact" class="footer-column">
+          <h4>Social</h4>
+          <div class="social-links">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">t</a>
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">yt</a>
+            <a href="#" class="social-icon">ig</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Travel Explorer - Siddheswar</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
